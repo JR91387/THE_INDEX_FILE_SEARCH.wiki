@@ -33,7 +33,7 @@ the-index find report --tag taxes --author alice
 the-index find invoice --ext pdf --kind file
 ```
 
-<p align="center"><img src="https://raw.githubusercontent.com/JR91387/THE_INDEX_FILE_SEARCH/main/docs/assets/term-find_v1.png" width="720" alt="the-index find garden notes: the Garden notes document with its folder, size and date"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/JR91387/THE_INDEX_FILE_SEARCH/main/docs/assets/term-find_v1.png" width="720" alt="the-index find garden notes: the Garden notes document with its path, size, title and author"></p>
 
 On the pages, press **Ctrl-K** (or `/`) to search the same way.
 
