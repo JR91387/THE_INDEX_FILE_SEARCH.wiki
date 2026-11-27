@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/JR91387/THE_INDEX_FILE_SEARCH/main/docs/assets/banner_v1.png" width="760" alt="THE INDEX: know what is on your machines and what changed"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/JR91387/THE_INDEX_FILE_SEARCH/main/docs/assets/banner_v2.png" width="760" alt="THE INDEX: a catalog your AI can search, what is on your machines and what changed"></p>
 
 # THE INDEX wiki
 
